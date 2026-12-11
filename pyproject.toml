@@ -1,7 +1,7 @@
 [project]
 name = "fastapi-blog"
 version = "0.1.0"
-description = "Add your description here"
+description = "A blog application built with FastAPI, Jinja2 and Pydantic"
 readme = "README.md"
 authors = [
     { name = "Anshul Yadav", email = "aannsshhuull0007@gmail.com" }

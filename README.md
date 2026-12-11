@@ -1,8 +1,6 @@
 # FastAPI Blog
 
-A blog application built with FastAPI, following [Corey Schafer's FastAPI series](https://www.youtube.com/playlist?list=PL-osiE80TeTsak-c-QsVeg0YYG_0TeyXI).
-
-Server-rendered pages with Jinja2 alongside a JSON API, built up lecture by lecture.
+A blog application built with FastAPI — server-rendered pages with Jinja2 alongside a JSON API.
 
 ## Stack
 
@@ -46,20 +44,23 @@ templates/         Jinja2 templates (layout, home, post, error)
 static/            CSS, icons, images
 ```
 
-## Progress
+## Status
 
-- [x] Routing and Jinja2 templates
-- [x] Static files and a shared base layout
-- [x] Post detail pages
-- [x] Custom error handling (HTML and JSON)
-- [x] Pydantic schemas and response models
-- [x] Creating posts through the API
-- [ ] Database with SQLAlchemy
-- [ ] User accounts and authentication
-- [ ] Editing and deleting posts
-- [ ] Profile picture uploads
-- [ ] Deployment
+Implemented:
 
-## Notes
+- Routing and Jinja2 templates
+- Static files and a shared base layout
+- Post detail pages
+- Custom error handling (HTML and JSON)
+- Pydantic schemas and response models
+- Creating posts through the API
 
-Posts currently live in an in-memory list and reset whenever the server restarts. A database arrives in a later lecture.
+Planned:
+
+- Database with SQLAlchemy
+- User accounts and authentication
+- Editing and deleting posts
+- Profile picture uploads
+- Deployment
+
+Posts currently live in an in-memory list and reset whenever the server restarts.
