@@ -22,6 +22,8 @@ wheels/
 # User uploads
 static/profile_pics/*
 !static/profile_pics/default.jpg
+media/profile_pics/*
+!media/profile_pics/.gitkeep
 
 # Editors / OS
 .vscode/
